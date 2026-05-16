@@ -1,7 +1,18 @@
-# Projet de Gestion de Stock SQL
+# 📦 Système de Gestion de Stock - Prêt-à-Porter
 
-Ce dépôt contient les scripts SQL et la modélisation pour le projet de gestion de stock.
+## 🎯 Concept du Projet
+Ce projet consiste en la modélisation et l'implémentation d'une base de données relationnelle pour optimiser la gestion des stocks d'une boutique de vêtements. L'objectif est de centraliser le suivi des produits, des catégories, et des flux de marchandises (commandes fournisseurs et livraisons).
 
+## 🛠️ Fonctionnalités Clés
+- **Gestion du Catalogue :** Organisation par catégories et suivi détaillé des produits (tailles, couleurs, prix).
+- **Suivi des Fournisseurs :** Répertoire des partenaires et gestion des historiques de commandes.
+- **Contrôle du Stock en Temps Réel :** Monitoring des niveaux de stock et alertes de rupture.
+- **Analyse des Ventes :** Traçabilité des lignes de commande pour une meilleure visibilité sur les sorties de stock.
+
+## 💻 Stack Technique
+- **SGBD :** PostgreSQL / DBeaver
+- **Langage :** SQL (DDL, DML)
+- **Outil de Modélisation :** Schéma ERD (DBeaver)
 ## Captures d'écran du projet
 
 ### Alertes de stock
